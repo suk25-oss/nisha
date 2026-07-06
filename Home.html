@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BraniacWeb - Flexbox Layout</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #007bff;
+}
+
+/* NAV */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+    text-align: center;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CONTENT */
+.content {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    display: flex;
+    gap: 15px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>BrainacWeb</h1>
+    <nav>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Categories.html">Categories</a></li>
+            <li><a href="Mini Quiz.html">Mini Quiz</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>KNOWLEDGE IS THE MOST POWERFULL TOOL IN THE WORLD</h2>
+</section>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+
+    <!-- CONTENT -->
+    <div class="content">
+        
+        <div class="card">
+            <img src="https://www.google.com/imgres?q=tourist%20places%20sikkim&imgurl=https%3A%2F%2Fwww.esikkimtourism.in%2Fwp-content%2Fuploads%2F2019%2F04%2Ftopmarch.jpg&imgrefurl=https%3A%2F%2Fwww.esikkimtourism.in%2Fplaces-to-visit-in-sikkim%2F&docid=8muaywp5LvFNKM&tbnid=CcJ3W3IFGFsVxM&vet=12ahUKEwi67Z6jx_6TAxXSaPUHHSjkGvQQnPAOegQIGRAB..i&w=923&h=677&hcb=2&ved=2ahUKEwi67Z6jx_6TAxXSaPUHHSjkGvQQnPAOegQIGRAB">
+            <div>
+                <h3>Top Quizes in 2026</h3>
+                <p>Participate to earn interesting rewards and scholarship.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/120">
+            <div>
+                <h3>Find best schools our colleges within your expenses.</h3>
+                <p>We will provide </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h3>Quick Links</h3>
+        <p>Blog</p>
+        <p>Contact</p>
+        <p>Support</p>
+    </aside>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 BraniacWeb | Flexbox Layout</p>
+</footer>
+
+</body>
+</html>

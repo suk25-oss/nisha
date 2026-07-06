@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechTraveler</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #007bff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 300px;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h2 {
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* CONTENT */
+.content {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARDS */
+.card {
+    display: flex;
+    gap: 15px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 150px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+}
+
+.sidebar p {
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechTraveler</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="">Destinations</a></li>
+            <li><a href="#">Gear</a></li>
+            <li><a href="#">Work</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Explore the World While Working Remotely</h2>
+</section>
+
+<div class="container">
+
+    <div class="content">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <div>
+                <h3>Top Travel Destinations</h3>
+                <p>Explore amazing places like Bali, Switzerland and Iceland.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+            <div>
+                <h3>Best Travel Gear</h3>
+                <p>Discover laptops, backpacks and gadgets for travel.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+            <div>
+                <h3>Remote Work Tips</h3>
+                <p>Learn how to work and travel efficiently.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="sidebar">
+        <h3>Quick Links</h3>
+        <p>Blog</p>
+        <p>Contact</p>
+        <p>Support</p>
+        <p>About Us</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026  | Designed with Flexbox</p>
+</footer>
+
+</body>
+</html>
